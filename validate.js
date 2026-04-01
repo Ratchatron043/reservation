@@ -32,4 +32,12 @@ function validateForm(){
 			return false;
 		}
 	}
+
+	function openTab(tabId) {
+  const tabs = document.querySelectorAll(".tab-content");
+  tabs.forEach(t => t.style.display = "none");
+
+  document.getElementById(tabId).style.display = "block";
+}
+
 }
